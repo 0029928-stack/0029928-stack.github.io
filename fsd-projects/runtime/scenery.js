@@ -19,6 +19,10 @@ const scenery = {
   lamp: {
     imageUrl: "images/backgrounds/lamp.png",
     loopWidth: 1400,
-    instances: [{ x: 700, width: 50, height: 150, speedX: 0 }],
+    instances: [{x: 700, width: 50, height: 150, speedX: 0 },
+      {x: 300, width: 50, height: 150, speedX: 0 },
+      {x: 1200, width: 50, height: 150, speedX: 0 },
+    ]
   },
+
 };
